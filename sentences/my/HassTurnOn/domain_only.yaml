@@ -1,14 +1,21 @@
+# HassTurnOn - domain_only
+# example: မီး ဖွင့်ပါ
+# slots: {}
+
 language: my
 data:
-  - sentences: []
-    example: ""
+  - sentences:
+      - "(မီး|မီးလုံး|မီးအိမ်|မီးတွေ) [ကို] (ဖွင့်|ဖွင့်ပါ|ဖွင့်ပေး|ဖွင့်ပေးပါ|ဖွင့်လိုက်ပါ)"
+    example: "မီး ဖွင့်ပါ"
     inferred_domain: light
     response: lights_area
-  - sentences: []
-    example: ""
+  - sentences:
+      - "(ပန်ကာ|ပန်ကာတွေ) [ကို] (ဖွင့်|ဖွင့်ပါ|ဖွင့်ပေး|ဖွင့်ပေးပါ|ဖွင့်လိုက်ပါ)"
+    example: "ပန်ကာ ဖွင့်ပါ"
     inferred_domain: fan
     response: fans_area
-  - sentences: []
+  - sentences:
+      - "မီး ဖွင့်ပါ"
     inferred_domain: light
     response: lights_area
     speech_to_phrase: true

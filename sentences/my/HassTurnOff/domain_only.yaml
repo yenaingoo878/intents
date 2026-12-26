@@ -1,14 +1,21 @@
+# HassTurnOff - domain_only
+# example: မီး ပိတ်ပါ
+# slots: {}
+
 language: my
 data:
-  - sentences: []
-    example: ""
+  - sentences:
+      - "(မီး|မီးလုံး|မီးအိမ်|မီးတွေ) [ကို] (ပိတ်|ပိတ်ပါ|ပိတ်ပေး|ပိတ်ပေးပါ|ပိတ်လိုက်ပါ)"
+    example: "မီး ပိတ်ပါ"
     inferred_domain: light
     response: lights_area
-  - sentences: []
-    example: ""
+  - sentences:
+      - "(ပန်ကာ|ပန်ကာတွေ) [ကို] (ပိတ်|ပိတ်ပါ|ပိတ်ပေး|ပိတ်ပေးပါ|ပိတ်လိုက်ပါ)"
+    example: "ပန်ကာ ပိတ်ပါ"
     inferred_domain: fan
     response: fans_area
-  - sentences: []
+  - sentences:
+      - "မီး ပိတ်ပါ"
     inferred_domain: light
     response: lights_area
     speech_to_phrase: true
