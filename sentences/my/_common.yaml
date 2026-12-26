@@ -67,5 +67,6 @@ lists:
         out: "on"
       - in: "(လူမရှိ|မရှိ|လွတ်နေ)"
         out: "off"
+
 expansion_rules: {}
 skip_words: []
