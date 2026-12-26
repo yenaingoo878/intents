@@ -1,18 +1,28 @@
+ots: { area }
+
 language: my
 data:
-  - sentences: []
-    example: ""
+  - sentences:
+      - "{area} (ထဲက|မှာရှိတဲ့|က|ရှိ) (မီး|မီးလုံး|မီးအိမ်|မီးအားလုံး|မီးတွေ) [ကို] (ဖွင့်|ဖွင့်ပါ|ဖွင့်ပေး|ဖွင့်ပေးပါ|ဖွင့်လိုက်ပါ)"
+      - "{area} (မီး|မီးလုံး|မီးအိမ်|မီးအားလုံး|မီးတွေ) [ကို] (ဖွင့်|ဖွင့်ပါ|ဖွင့်ပေး|ဖွင့်ပေးပါ|ဖွင့်လိုက်ပါ)"
+    example: "ဧည့်ခန်း ထဲက မီးအားလုံး ဖွင့်ပါ"
     inferred_domain: light
     response: lights_area
-  - sentences: []
-    example: ""
+  - sentences:
+      - "{area} (ထဲက|မှာရှိတဲ့|က|ရှိ) (ပန်ကာ|ပန်ကာအားလုံး|ပန်ကာတွေ) [ကို] (ဖွင့်|ဖွင့်ပါ|ဖွင့်ပေး|ဖွင့်ပေးပါ|ဖွင့်လိုက်ပါ)"
+      - "{area} (ပန်ကာ|ပန်ကာအားလုံး|ပန်ကာတွေ) [ကို] (ဖွင့်|ဖွင့်ပါ|ဖွင့်ပေး|ဖွင့်ပေးပါ|ဖွင့်လိုက်ပါ)"
+    example: "ဧည့်ခန်း ထဲက ပန်ကာအားလုံး ဖွင့်ပါ"
     inferred_domain: fan
     response: fans_area
-  - sentences: []
+  - sentences:
+      - "{area} ထဲက မီး ဖွင့်ပါ"
+      - "{area} မီး ဖွင့်ပါ"
     inferred_domain: light
     response: lights_area
     speech_to_phrase: true
-  - sentences: []
+  - sentences:
+      - "{area} ထဲက ပန်ကာ ဖွင့်ပါ"
+      - "{area} ပန်ကာ ဖွင့်ပါ"
     inferred_domain: fan
     response: fans_area
     speech_to_phrase: true
