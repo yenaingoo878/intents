@@ -32,6 +32,40 @@ responses:
     timer_not_found: "တောင်းပန်ပါတယ်၊ အဲဒီ အချိန်မှတ်စက် (timer) ကို ရှာမတွေ့ပါဘူး"
     multiple_timers_matched: "တောင်းပန်ပါတယ်၊ အချိန်မှတ်စက် (timer) အများကြီးကို တစ်ပြိုင်နက် လုပ်ဆောင်မပေးနိုင်ပါဘူး"
     no_timer_support: "တောင်းပန်ပါတယ်၊ ဒီစက်ပစ္စည်းမှာ အချိန်မှတ်စက် (timer) လုပ်ဆောင်ချက် မရပါဘူး"
-lists: {}
+lists:
+  on_off_states:
+    values:
+      - in: "(ဖွင့်ထား|ပွင့်နေ|ဖွင့်နေ|ဖွင့်ထားတာ|ပွင့်)"
+        out: "on"
+      - in: "(ပိတ်ထား|ပိတ်နေ|ပိတ်ထားတာ|ပိတ်)"
+        out: "off"
+  cover_states:
+    values:
+      - in: "(ဖွင့်ထား|ပွင့်နေ|ပွင့်)"
+        out: "open"
+      - in: "(ပိတ်ထား|ပိတ်နေ|ပိတ်)"
+        out: "closed"
+      - in: "ဖွင့်နေတုန်း"
+        out: "opening"
+      - in: "ပိတ်နေတုန်း"
+        out: "closing"
+  lock_states:
+    values:
+      - in: "(သော့ခတ်ထား|လော့ချထား|သော့ခတ်နေ|ခတ်ထား)"
+        out: "locked"
+      - in: "(သော့ဖွင့်ထား|လော့ဖွင့်ထား|သော့မခတ်ထား)"
+        out: "unlocked"
+  bs_open_states:
+    values:
+      - in: "(ဖွင့်ထား|ပွင့်နေ|ပွင့်)"
+        out: "on"
+      - in: "(ပိတ်ထား|ပိတ်နေ|ပိတ်)"
+        out: "off"
+  bs_occupancy_states:
+    values:
+      - in: "(လူရှိနေ|လူရှိ|ရှိနေ)"
+        out: "on"
+      - in: "(လူမရှိ|မရှိ|လွတ်နေ)"
+        out: "off"
 expansion_rules: {}
 skip_words: []

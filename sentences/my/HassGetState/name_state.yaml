@@ -1,42 +1,64 @@
 language: my
 data:
-  - sentences: []
-    example: ""
+  # on/off domains (light, switch, fan)
+  - sentences:
+      - "{name} [က] {on_off_states:state} လား"
+      - "{name} [က] {on_off_states:state} နေလား"
+    example: "မီးဖိုချောင်မီး ပွင့်နေ လား"
     name_domains: on_off
     response: one_yesno
-  - sentences: []
-    example: ""
+
+  # covers and valves (open/closed/...)
+  - sentences:
+      - "{name} [က] {cover_states:state} လား"
+    example: "ဂိုဒေါင်တံခါး ဖွင့်ထား လား"
     name_domains: open_closed
     response: one_yesno
-  - sentences: []
-    example: ""
+
+  # locks (locked/unlocked)
+  - sentences:
+      - "{name} [က] {lock_states:state} လား"
+    example: "အိမ်ရှေ့တံခါး သော့ခတ်ထား လား"
     name_domains:
       - lock
     response: one_yesno
-  - sentences: []
-    example: ""
+
+  # binary sensors - openings (open/closed)
+  - sentences:
+      - "{name} [က] {bs_open_states:state} လား"
+    example: "ဝရန်တာတံခါး ပွင့်နေ လား"
     name_domains:
       - binary_sensor
     response: one_yesno
-  - sentences: []
-    example: ""
+
+  # binary sensors - occupancy
+  - sentences:
+      - "{name} [မှာ] {bs_occupancy_states:state} လား"
+    example: "ရုံးခန်း sensor မှာ လူရှိနေ လား"
     name_domains:
       - binary_sensor
     response: one_yesno
-  - sentences: []
+
+  # Speech-to-Phrase: lean subset of the blocks above.
+  - sentences:
+      - "{name} {on_off_states:state} လား"
     name_domains:
       - light
       - switch
       - fan
     response: one_yesno
     speech_to_phrase: true
-  - sentences: []
+
+  - sentences:
+      - "{name} {cover_states:state} လား"
     name_domains:
       - cover
       - valve
     response: one_yesno
     speech_to_phrase: true
-  - sentences: []
+
+  - sentences:
+      - "{name} {lock_states:state} လား"
     name_domains:
       - lock
     response: one_yesno

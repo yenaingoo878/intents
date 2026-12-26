@@ -1,10 +1,13 @@
 language: my
 data:
-  - sentences: []
-    example: ""
+  - sentences:
+      - "{name} [ရဲ့] (အခြေအနေ|တန်ဖိုး) [က] (ဘယ်လောက်လဲ|ဘာလဲ|ဘယ်လိုရှိလဲ)"
+      - "{name} (ဘယ်လောက်ရှိလဲ|ဘယ်လောက်လဲ|ဘာအခြေအနေလဲ)"
+    example: "ဧည့်ခန်းအပူချိန် ဘယ်လောက်လဲ"
     name_domains: default
     response: one
-  - sentences: []
+  - sentences:
+      - "{name} ဘယ်လောက်လဲ"
     name_domains:
       - sensor
     response: one
