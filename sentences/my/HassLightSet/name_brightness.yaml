@@ -1,11 +1,15 @@
 language: my
 data:
-  - sentences: []
-    example: ""
+  - sentences:
+      - "{name} [ရဲ့] (အလင်း|အလင်းအား) [ကို] {brightness} (ရာခိုင်နှုန်း|%) [မှာ] (ထား|ထားပါ|ထားပေးပါ|ချိန်|ချိန်ပါ|ချိန်ပေးပါ)"
+      - "{name} [ကို] {brightness} (ရာခိုင်နှုန်း|%) [မှာ] (ထား|ထားပါ|ထားပေးပါ|ချိန်|ချိန်ပါ|ချိန်ပေးပါ)"
+    example: "မျက်နှာကြက်မီး အလင်း 50 ရာခိုင်နှုန်း ထားပါ"
     name_domains:
       - light
     response: brightness
-  - sentences: []
+  - sentences:
+      - "{name} အလင်း {brightness} ရာခိုင်နှုန်း ထားပါ"
+      - "{name} {brightness} ရာခိုင်နှုန်း ထားပါ"
     name_domains:
       - light
     response: brightness

@@ -2,6 +2,6 @@ language: my
 responses:
   intents:
     HassLightSet:
-      brightness: "TODO: Brightness set"
-      color: "TODO: Color set"
-      temperature: "TODO: Color temperature set"
+      brightness: "အလင်းအားကို ချိန်ညှိလိုက်ပါပြီ"
+      color: "အရောင်ကို ပြောင်းလဲလိုက်ပါပြီ"
+      temperature: "အလင်းရောင်အပူချိန်ကို ချိန်ညှိလိုက်ပါပြီ"

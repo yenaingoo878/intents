@@ -1,10 +1,13 @@
 language: my
 data:
-  - sentences: []
-    example: ""
+  - sentences:
+      - "{area} (ထဲက|မှာရှိတဲ့|က|ရှိ) (မီး|မီးလုံး|မီးအိမ်|မီးတွေ) [ရဲ့] (အလင်း|အလင်းအား) [ကို] {brightness} (ရာခိုင်နှုန်း|%) [မှာ] (ထား|ထားပါ|ထားပေးပါ|ချိန်|ချိန်ပါ|ချိန်ပေးပါ)"
+      - "{area} (မီး|မီးလုံး|မီးအိမ်|မီးတွေ) [ရဲ့] (အလင်း|အလင်းအား) [ကို] {brightness} (ရာခိုင်နှုန်း|%) [မှာ] (ထား|ထားပါ|ထားပေးပါ|ချိန်|ချိန်ပါ|ချိန်ပေးပါ)"
+    example: "ဧည့်ခန်း မီး အလင်း 50 ရာခိုင်နှုန်း ထားပါ"
     inferred_domain: light
     response: brightness
-  - sentences: []
+  - sentences:
+      - "{area} မီး {brightness} ရာခိုင်နှုန်း ထားပါ"
     inferred_domain: light
     response: brightness
     speech_to_phrase: true
